@@ -213,18 +213,17 @@
         <div class="container">
             <h2 class="section-title"><span class="section-number">03.</span> Some Things I've Built</h2>
 
-            <!-- Project 1: ParkerAI -->
+            <!-- Project: KPMG GenAI Agent -->
             <div class="project-card">
                 <div class="project-image">
-                    <div class="carousel" id="carousel-parker">
+                    <div class="carousel" id="carousel-kpmg">
                         <div class="carousel-track">
-                            <div class="carousel-slide"><img src="assets/parker-ai-00.png" alt="ParkerAI 1"></div>
-                            <div class="carousel-slide"><img src="assets/parker-ai-01.png" alt="ParkerAI 2"></div>
-                            <div class="carousel-slide"><img src="assets/parker-ai-02.png" alt="ParkerAI 3"></div>
-                            <div class="carousel-slide"><img src="assets/parker-ai-03.png" alt="ParkerAI 4"></div>
-                            <div class="carousel-slide"><img src="assets/parker-ai-04.png" alt="ParkerAI 5"></div>
-                            <div class="carousel-slide"><img src="assets/parker-ai-05.png" alt="ParkerAI 6"></div>
-                            <!-- <div class="carousel-slide"><img src="assets/parker-ai-06.png" alt="ParkerAI 7"></div> -->
+                            <div class="carousel-slide"><img src="assets/kpmg-agent-00.png" alt="KPMG Agent 1" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/kpmg-agent-01.png" alt="KPMG Agent 2" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/kpmg-agent-02.png" alt="KPMG Agent 3" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/kpmg-agent-03.png" alt="KPMG Agent 4" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/kpmg-agent-04.png" alt="KPMG Agent 5" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/kpmg-agent-05.png" alt="KPMG Agent 6" loading="lazy"></div>
                         </div>
                         <div class="carousel-indicators"></div>
                         <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -239,7 +238,163 @@
                             </svg></button>
                     </div>
                 </div>
+                <div class="project-content">
+                    <p class="project-overline">Featured Project</p>
+                    <h3 class="project-title"><a href="https://huggingface.co/spaces/Shai-Shillo/KPMG-Agent" target="_blank">KPMG GenAI Agent</a></h3>
+                    <div class="project-description">
+                        <p>
+                            Extracts scanned National Insurance forms (Hebrew/English, handwritten or typed) into validated JSON with OCR + GPT-4o, and runs a bilingual RAG chatbot that answers HMO benefit questions personalized to the user's HMO and tier.
+                        </p>
+                    </div>
+                    <ul class="project-tech-list">
+                        <li>Python</li>
+                        <li>FastAPI</li>
+                        <li>Azure OpenAI</li>
+                        <li>Document Intelligence</li>
+                        <li>RAG</li>
+                        <li>Gradio</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/ShaiShillo/KPMG-Agent" target="_blank" aria-label="GitHub Link"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="feather feather-github">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://huggingface.co/spaces/Shai-Shillo/KPMG-Agent" target="_blank" aria-label="External Link">
+                            <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="feather feather-external-link">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
 
+            <!-- Project: Monitoring RAG Agent -->
+            <div class="project-card right-aligned">
+                <div class="project-content">
+                    <p class="project-overline">Featured Project</p>
+                    <h3 class="project-title"><a href="https://huggingface.co/spaces/Shai-Shillo/rag-agent-demo" target="_blank">Monitoring RAG Agent</a></h3>
+                    <div class="project-description">
+                        <p>
+                            An AI agent for querying security event logs in natural language. A tool-calling agent retrieves events from a vector store and returns a summary, anomalies, recommendations and a severity-tagged timeline.
+                        </p>
+                    </div>
+                    <ul class="project-tech-list">
+                        <li>Python</li>
+                        <li>Google ADK</li>
+                        <li>Gemini 2.5 Flash</li>
+                        <li>ChromaDB</li>
+                        <li>Gradio</li>
+                        <li>Docker</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/ShaiShillo/RAG-Monitoring-Agent" target="_blank" aria-label="GitHub Link"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="feather feather-github">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://huggingface.co/spaces/Shai-Shillo/rag-agent-demo" target="_blank" aria-label="External Link">
+                            <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="feather feather-external-link">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <div class="carousel" id="carousel-rag">
+                        <div class="carousel-track">
+                            <div class="carousel-slide"><img src="assets/rag-agent-00.png" alt="Monitoring RAG Agent 1" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/rag-agent-01.png" alt="Monitoring RAG Agent 2" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/rag-agent-02.png" alt="Monitoring RAG Agent 3" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/rag-agent-03.png" alt="Monitoring RAG Agent 4" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/rag-agent-04.png" alt="Monitoring RAG Agent 5" loading="lazy"></div>
+                        </div>
+                        <div class="carousel-indicators"></div>
+                        <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg></button>
+                        <button class="carousel-btn next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project: Cloud FMS -->
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="carousel" id="carousel-cloudfms">
+                        <div class="carousel-track">
+                            <div class="carousel-slide"><img src="assets/cloud-fms-00.png" alt="Cloud FMS 1" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/cloud-fms-01.png" alt="Cloud FMS 2" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/cloud-fms-02.png" alt="Cloud FMS 3" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/cloud-fms-03.png" alt="Cloud FMS 4" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/cloud-fms-04.png" alt="Cloud FMS 5" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/cloud-fms-05.png" alt="Cloud FMS 6" loading="lazy"></div>
+                            <div class="carousel-slide"><img src="assets/cloud-fms-06.png" alt="Cloud FMS 7" loading="lazy"></div>
+                        </div>
+                        <div class="carousel-indicators"></div>
+                        <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg></button>
+                        <button class="carousel-btn next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg></button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <p class="project-overline">Featured Project</p>
+                    <h3 class="project-title"><a href="https://github.com/ShaiShillo/cloud-FMS" target="_blank">Cloud FMS</a></h3>
+                    <div class="project-description">
+                        <p>
+                            A cloud-native file manager on Google Cloud. Files go directly to Cloud Storage via signed URLs, and a Cloud Function indexes each upload in Firestore for real-time updates. Nested folders, search, filters and an admin view.
+                        </p>
+                    </div>
+                    <ul class="project-tech-list">
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Node.js</li>
+                        <li>Cloud Run</li>
+                        <li>Firestore</li>
+                        <li>Cloud Functions</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/ShaiShillo/cloud-FMS" target="_blank" aria-label="GitHub Link"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="feather feather-github">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project: ParkerAI -->
+            <div class="project-card right-aligned">
                 <div class="project-content">
                     <p class="project-overline">Featured Project</p>
                     <h3 class="project-title"><a href="https://github.com/parkingLotsNotifier" target="_blank">ParkerAI
@@ -270,11 +425,61 @@
                         </a>
                     </div>
                 </div>
+                <div class="project-image">
+                    <div class="carousel" id="carousel-parker">
+                        <div class="carousel-track">
+                            <div class="carousel-slide"><img src="assets/parker-ai-00.png" alt="ParkerAI 1"></div>
+                            <div class="carousel-slide"><img src="assets/parker-ai-01.png" alt="ParkerAI 2"></div>
+                            <div class="carousel-slide"><img src="assets/parker-ai-02.png" alt="ParkerAI 3"></div>
+                            <div class="carousel-slide"><img src="assets/parker-ai-03.png" alt="ParkerAI 4"></div>
+                            <div class="carousel-slide"><img src="assets/parker-ai-04.png" alt="ParkerAI 5"></div>
+                            <div class="carousel-slide"><img src="assets/parker-ai-05.png" alt="ParkerAI 6"></div>
+                            <!-- <div class="carousel-slide"><img src="assets/parker-ai-06.png" alt="ParkerAI 7"></div> -->
+                        </div>
+                        <div class="carousel-indicators"></div>
+                        <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg></button>
+                        <button class="carousel-btn next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg></button>
+                    </div>
+                </div>
             </div>
 
-
-            <!-- Project 2: Campus-Nav -->
-            <div class="project-card right-aligned">
+            <!-- Project: Campus-Nav -->
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="carousel" id="carousel-campus">
+                        <div class="carousel-track">
+                            <div class="carousel-slide"><img src="assets/campus-nav-00.png" alt="Campus-Nav 1">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/campus-nav-01.png" alt="Campus-Nav 2">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/campus-nav-02.png" alt="Campus-Nav 3">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/campus-nav-03.png" alt="Campus-Nav 4">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/campus-nav-04.png" alt="Campus-Nav 5">
+                            </div>
+                        </div>
+                        <div class="carousel-indicators"></div>
+                        <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg></button>
+                        <button class="carousel-btn next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg></button>
+                    </div>
+                </div>
                 <div class="project-content">
                     <p class="project-overline">Featured Project</p>
                     <h3 class="project-title"><a href="https://shaishillo.github.io/Campus-Nav/"
@@ -312,70 +517,10 @@
                         </a>
                     </div>
                 </div>
-                <div class="project-image">
-                    <div class="carousel" id="carousel-campus">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="assets/campus-nav-00.png" alt="Campus-Nav 1">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/campus-nav-01.png" alt="Campus-Nav 2">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/campus-nav-02.png" alt="Campus-Nav 3">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/campus-nav-03.png" alt="Campus-Nav 4">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/campus-nav-04.png" alt="Campus-Nav 5">
-                            </div>
-                        </div>
-                        <div class="carousel-indicators"></div>
-                        <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="15 18 9 12 15 6"></polyline>
-                            </svg></button>
-                        <button class="carousel-btn next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="9 18 15 12 9 6"></polyline>
-                            </svg></button>
-                    </div>
-                </div>
             </div>
 
-            <!-- Project 3: MERN Admin Dashboard -->
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="carousel" id="carousel-mern">
-                        <div class="carousel-track">
-                            <div class="carousel-slide"><img src="assets/mern-dashboard-00.png" alt="MERN Dashboard 1">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/mern-dashabord-01.png" alt="MERN Dashboard 2">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/mern-dashboard-02.png" alt="MERN Dashboard 3">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/mern-dashboard-03.png" alt="MERN Dashboard 4">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/mern-dashboard-04.png" alt="MERN Dashboard 5">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/mern-dashboard-05.png" alt="MERN Dashboard 6">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/mern-dashboard-06.png" alt="MERN Dashboard 7">
-                            </div>
-                            <div class="carousel-slide"><img src="assets/mern-dashboard-07.png" alt="MERN Dashboard 8">
-                            </div>
-                        </div>
-                        <div class="carousel-indicators"></div>
-                        <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="15 18 9 12 15 6"></polyline>
-                            </svg></button>
-                        <button class="carousel-btn next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="9 18 15 12 9 6"></polyline>
-                            </svg></button>
-                    </div>
-                </div>
+            <!-- Project: MERN Admin Dashboard -->
+            <div class="project-card right-aligned">
                 <div class="project-content">
                     <p class="project-overline">Featured Project</p>
                     <h3 class="project-title"><a href="https://mern-admin-dashboard-frontend-ob7l.onrender.com/"
@@ -414,10 +559,49 @@
                         </a>
                     </div>
                 </div>
+                <div class="project-image">
+                    <div class="carousel" id="carousel-mern">
+                        <div class="carousel-track">
+                            <div class="carousel-slide"><img src="assets/mern-dashboard-00.png" alt="MERN Dashboard 1">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/mern-dashabord-01.png" alt="MERN Dashboard 2">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/mern-dashboard-02.png" alt="MERN Dashboard 3">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/mern-dashboard-03.png" alt="MERN Dashboard 4">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/mern-dashboard-04.png" alt="MERN Dashboard 5">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/mern-dashboard-05.png" alt="MERN Dashboard 6">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/mern-dashboard-06.png" alt="MERN Dashboard 7">
+                            </div>
+                            <div class="carousel-slide"><img src="assets/mern-dashboard-07.png" alt="MERN Dashboard 8">
+                            </div>
+                        </div>
+                        <div class="carousel-indicators"></div>
+                        <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg></button>
+                        <button class="carousel-btn next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg></button>
+                    </div>
+                </div>
             </div>
 
-            <!-- Project 4: Fitness Training App -->
-            <div class="project-card right-aligned">
+            <!-- Project: Fitness Training App -->
+            <div class="project-card">
+                <div class="project-image">
+                    <video controls muted loop playsinline>
+                        <source src="assets/kotlin-fitness-app-project-video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
                 <div class="project-content">
                     <p class="project-overline">Featured Project</p>
                     <h3 class="project-title"><a href="https://github.com/ShaiShillo/Fitness-Training-App"
@@ -447,22 +631,10 @@
                         </a>
                     </div>
                 </div>
-                <div class="project-image">
-                    <video controls muted loop playsinline>
-                        <source src="assets/kotlin-fitness-app-project-video.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
             </div>
 
-            <!-- Project 5: Calorie Tracker -->
-            <div class="project-card">
-                <div class="project-image">
-                    <video controls muted loop playsinline>
-                        <source src="assets/FED Project demo.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
+            <!-- Project: Calorie Tracker -->
+            <div class="project-card right-aligned">
                 <div class="project-content">
                     <p class="project-overline">Featured Project</p>
                     <h3 class="project-title"><a href="#" onclick="return false;">Calorie Tracker</a></h3>
@@ -480,6 +652,12 @@
                     <div class="project-links">
                         <!-- No links provided -->
                     </div>
+                </div>
+                <div class="project-image">
+                    <video controls muted loop playsinline>
+                        <source src="assets/FED Project demo.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
                 </div>
             </div>
 

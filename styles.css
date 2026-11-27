@@ -470,7 +470,7 @@ ul {
 
 /* Specific Project Sizing */
 /* ParkerAI: Use contain to show full doc, white bg to fill space */
-.project-card:first-of-type .carousel-slide img {
+#carousel-parker .carousel-slide img {
     object-fit: contain;
     background-color: #ffffff;
 }
